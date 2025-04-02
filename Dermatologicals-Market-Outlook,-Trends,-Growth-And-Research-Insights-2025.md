@@ -8,7 +8,8 @@ The market refers to the industry focused on products and treatments for skin-re
 
 The Rising Prevalence of Skin Diseases Surges the Demand for Dermatology products and has Readily Aided the Market Growth
 Technological Advancement in the Field of Dermatology Gives Rise to the Demand for the Market.
-The global dermatologicals market segmentation:
+
+**The global dermatologicals market segmentation:**
 1) By Disease Type: Acne, Dermatitis, Psoriasis, Skin Cancer, Rosacea, Alopecia, Others
 2) By Type: Medical Dermatology, Surgical Dermatology, Paediatric Dermatology, Cosmetic Dermatology, Dermato-immunology, Others
 3) By Route of Administration: Topical, Oral, Parenteral
