@@ -5,13 +5,14 @@ Precision Business Insights has published a report on the global freight forward
 The market refers to the industry that facilitates the transportation and shipment of goods across different locations, whether domestically or internationally. Freight forwarders act as intermediaries between shippers and carriers, managing logistics, documentation, customs clearance, and supply chain operations to ensure the smooth movement of cargo
 
 **The freight forwarding market is driven by several key factors that shape its growth and evolution:**
+
 **Globalization & Trade Expansion:** Increasing international trade and cross-border commerce fuel the demand for efficient freight forwarding services.
 
 **E-commerce Boom:** The rapid rise of online shopping has intensified the need for streamlined logistics and last-mile delivery solutions.
 
 **Technological Advancements:** Innovations like AI, blockchain, and cloud computing are transforming freight forwarding operations, enhancing efficiency and transparency.
 
-**Manufacturing Growth: **Expanding industrial production and supply chain diversification contribute to the rising demand for freight forwarding.
+**Manufacturing Growth:** Expanding industrial production and supply chain diversification contribute to the rising demand for freight forwarding.
 
 **Regulatory & Geopolitical Factors**: Trade policies, tariffs, and geopolitical shifts influence market dynamics and create new trade corridors.
 
